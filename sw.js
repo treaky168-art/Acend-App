@@ -1,4 +1,4 @@
-const BUILD = "2026.11.15.01";
+const BUILD = "2026.12.12.01";
 const CACHE = "ascend-" + BUILD;
 
 // index.html asks for these as file?v=<build>. A new build changes that address, so a copy
